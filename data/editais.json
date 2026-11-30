@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T14:44:46.109208+00:00",
+  "geradoEm": "2026-11-30T17:45:27.368791+00:00",
   "totalEditais": 12,
   "erros": [
     "Falha ao raspar CNPq: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
