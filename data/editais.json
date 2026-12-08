@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T17:51:58.151260+00:00",
+  "geradoEm": "2026-12-08T17:26:23.167851+00:00",
   "totalEditais": 23,
   "erros": [],
   "editais": [
@@ -26,7 +26,7 @@
       "tipoRecurso": "Chamada pública / seleção de projetos",
       "fonte": "Governo Federal",
       "instrumento": "Termo de Outorga",
-      "prazo": "08/12/2026",
+      "prazo": "15/01/2027",
       "taxaVedada": false,
       "vedacao": "",
       "fonteVedacao": "",
@@ -36,10 +36,10 @@
       "_inscricaoInicio": "26/10/2026",
       "_documentos": [
         "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
+        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
+        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/FAQ_chamada31_2026_2830387.pdf",
         "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_I_chamada_312026_2830333.xls",
-        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_II_Chamada31_2026_2828156.docx",
-        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_III___Territorios_Atualizado_2830358._.xls",
-        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_III___Territorios_Atualizado_2830358._.xls"
+        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_II_Chamada31_2026_2828156.docx"
       ]
     },
     {
