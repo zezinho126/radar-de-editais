@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-23T12:52:40.691608+00:00",
+  "geradoEm": "2026-12-24T12:56:57.279365+00:00",
   "totalEditais": 24,
   "erros": [],
   "editais": [
@@ -26,7 +26,7 @@
       "tipoRecurso": "Chamada pública / seleção de projetos",
       "fonte": "Governo Federal",
       "instrumento": "Termo de Outorga",
-      "prazo": "31/03/2026",
+      "prazo": "31/03/2027",
       "taxaVedada": false,
       "vedacao": "",
       "fonteVedacao": "",
@@ -315,7 +315,7 @@
       "tipoRecurso": "Chamada pública / seleção de projetos",
       "fonte": "Governo Federal",
       "instrumento": "Termo de Outorga",
-      "prazo": "01/02/2027",
+      "prazo": "03/03/2027",
       "taxaVedada": false,
       "vedacao": "",
       "fonteVedacao": "",
@@ -326,7 +326,8 @@
       "_documentos": [
         "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
         "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/ANEXO_I___Modelo_Estruturado_de_Proposta.docx",
-        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/ANEXO_II___Termo_de_Compromisso.docx"
+        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/ANEXO_II___Termo_de_Compromisso.docx",
+        "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Cronograma_Retificado_27_2026.pdf"
       ]
     },
     {
